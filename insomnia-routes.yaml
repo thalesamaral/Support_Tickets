@@ -1,0 +1,159 @@
+type: collection.insomnia.rest/5.0
+name: Support Tickets
+meta:
+  id: wrk_ea14ecd791794d90baa1fdc1423e846c
+  created: 1760286139482
+  modified: 1760286139482
+  description: ""
+collection:
+  - url: http://localhost:3333/tickets
+    name: INDEX
+    meta:
+      id: req_642a41d3a6604e01a5f5da61e66b4ece
+      created: 1760286149624
+      modified: 1760319825960
+      isPrivate: false
+      description: ""
+      sortKey: -1760286164241
+    method: GET
+    parameters:
+      - id: pair_a5a7c20942754334894a0a100199f15a
+        name: status
+        value: open
+        description: ""
+        disabled: true
+    headers:
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3333/tickets
+    name: CREATE
+    meta:
+      id: req_9029236694994e9fba211bd7407d0213
+      created: 1760286164141
+      modified: 1760319205192
+      isPrivate: false
+      description: ""
+      sortKey: -1760286164141
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"equipment": "Monitor",
+        	"description": "monitor não funciona",
+        	"user_name": "José"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3333/tickets/e88c588c-b134-46e3-aad6-c5bf4aba5b0e
+    name: UPDATE
+    meta:
+      id: req_48cf4eab2555431cb01365459b9c8b0b
+      created: 1760315300028
+      modified: 1760317709517
+      isPrivate: false
+      description: ""
+      sortKey: -1760315300028
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"equipment": "Teclado Mecanico",
+        	"description": "tecla x não funciona"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3333/tickets/853165b7-fd3b-4006-8eee-9c8ac073f9dc/close
+    name: CLOSE
+    meta:
+      id: req_cad0b747308449a585ca8308bd6125d1
+      created: 1760318547164
+      modified: 1760319809007
+      isPrivate: false
+      description: ""
+      sortKey: -1760318547164
+    method: PATCH
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"solution": "Equipamento trocado"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3333/tickets/e88c588c-b134-46e3-aad6-c5bf4aba5b0e
+    name: REMOVE
+    meta:
+      id: req_7f861bbe53074f71a00a5ca063bb3dfb
+      created: 1760320083820
+      modified: 1760320097835
+      isPrivate: false
+      description: ""
+      sortKey: -1760320083820
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/11.2.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_51dd2997d67807f559f403a399ff5af299377024
+    created: 1760286139487
+    modified: 1760286139487
+environments:
+  name: Base Environment
+  meta:
+    id: env_51dd2997d67807f559f403a399ff5af299377024
+    created: 1760286139485
+    modified: 1760286139485
+    isPrivate: false

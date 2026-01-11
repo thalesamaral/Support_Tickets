@@ -1,0 +1,13 @@
+{
+  "name": "support_tickets",
+  "version": "1.0.0",
+  "description": "API de gerenciamento de tickets de suporte",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Thales Amaral Lima",
+  "license": "ISC",
+  "type": "module",
+  "keywords": []
+}
